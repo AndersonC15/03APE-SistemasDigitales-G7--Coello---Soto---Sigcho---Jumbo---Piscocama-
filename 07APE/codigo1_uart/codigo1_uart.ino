@@ -7,7 +7,7 @@
 #define PIN_RX2 16   // UART2 recibe por aquí 
 #define PIN_TX2 17   // UART2 no transmite nada (pin sin cable) 
 const long BAUD_TX = 9600;   // velocidad del transmisor (UART1) 
-const long BAUD_RX = 9600;   // velocidad del receptor (UART2) 
+const long BAUD_RX = 4800;   // velocidad del receptor (UART2) 
 int numeroMensaje = 0; 
 void setup() { 
 Serial.begin(115200);                                  
