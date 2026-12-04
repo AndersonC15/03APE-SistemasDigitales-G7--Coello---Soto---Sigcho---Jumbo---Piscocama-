@@ -8,7 +8,7 @@
  
 #define PIN_SDA 21 
 #define PIN_SCL 22 
-#define DIR_LCD 0x27   // cámbienla por la dirección que mostró el Código 2 
+#define DIR_LCD 0x20   // cámbienla por la dirección que mostró el Código 2 
  
 LiquidCrystal_I2C lcd(DIR_LCD, 16, 2);   // dirección, columnas, filas 
 int contador = 0; 
