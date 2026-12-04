@@ -5,8 +5,7 @@
 #define PIN_SCK  18 
 #define PIN_MISO 19 
 #define PIN_MOSI 23 
-#define PIN_CS    
-5 
+#define PIN_CS 5 
 const uint32_t FRECUENCIA = 1000000;            
 // reloj SPI: 1 MHz 
 byte datos[] = {0x41, 0x55, 0xAA, 0x0F, 0xF0};  // 'A' y cuatro patrones de prueba 
